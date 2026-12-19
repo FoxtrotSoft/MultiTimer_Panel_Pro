@@ -1,0 +1,174 @@
+﻿================================================================
+ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ / LICENSE AGREEMENT
+================================================================
+
+--- РУССКИЙ ---
+
+Программа «МультиТаймер»
+Правообладатель: Foxtrot Soft
+Версия соглашения: 1.0
+
+Устанавливая, копируя или запуская программу, Вы принимаете
+настоящее соглашение. Если Вы с ним не согласны — удалите программу.
+
+1. ПРЕДМЕТ
+1.1. Настоящее соглашение даёт Вам право использовать программу
+     «МультиТаймер» (далее — «Программа») на условиях ниже.
+1.2. Передаётся простая (неисключительная) лицензия. Право
+     собственности на Программу остаётся у Правообладателя.
+
+2. БЕСПЛАТНОСТЬ — НАВСЕГДА
+2.1. Программа является бесплатной и будет оставаться бесплатной.
+2.2. Кнопка «Поддержать проект» — добровольное пожертвование. Это
+     благодарность автора, а не оплата: пожертвование не даёт
+     никаких преимуществ, прав или обязанностей и не подлежит возврату.
+2.3. Отсутствие пожертвования никак не ограничивает функциональность
+     Программы.
+
+3. ПРАВА ПОЛЬЗОВАТЕЛЯ
+Вы вправе:
+ - 3.1. Использовать Программу бесплатно, в любых личных и
+        коммерческих целях.
+ - 3.2. Копировать и передавать Программу другим лицам — при
+        условии, что передача бесплатна, Программа передаётся в
+        неизменном виде вместе с настоящим соглашением и с
+        сохранением всех упоминаний разработчика (см. раздел 4).
+
+4. АВТОРСТВО И УКАЗАНИЕ РАЗРАБОТЧИКА
+4.1. Запрещено удалять, скрывать или изменять упоминания
+     разработчика, включая: заголовок панели, окно «Поддержать
+     проект», электронную почту и иные атрибуты авторства внутри
+     Программы.
+4.2. Запрещено выдавать Программу за собственную разработку либо
+     распространять её от чужого имени.
+4.3. Указание автора при распространении обязательно:
+     «МультиТаймер © Foxtrot Soft».
+
+5. ОГРАНИЧЕНИЯ
+Запрещено:
+ - 5.1. Продавать Программу как таковую, а также включать её в
+        платные сборки и пакеты без письменного согласия
+        Правообладателя.
+ - 5.2. Модифицировать, декомпилировать, дизассемблировать
+        Программу и распространять изменённые версии.
+ - 5.3. Использовать Программу в деятельности, нарушающей закон.
+
+6. ДАННЫЕ ПОЛЬЗОВАТЕЛЯ
+6.1. Программа хранит настройки локально на Вашем компьютере
+     (файл timers_data.json).
+6.2. Программа не собирает, не передаёт и не продаёт Ваши данные.
+     Единственное сетевое действие — открытие страницы пожертвований
+     по Вашему явному клику.
+
+7. ОТКАЗ ОТ ГАРАНТИЙ
+7.1. Программа предоставляется «как есть», без каких-либо гарантий,
+     явных или подразумеваемых. Правообладатель не гарантирует
+     безошибочную и бесперебойную работу.
+7.2. В режиме эксклюзивного полноэкранного режима отдельных игр
+     панель может не отображаться — это особенность Windows, а не
+     неисправность Программы.
+
+8. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ
+8.1. Правообладатель не несёт ответственности за любой прямой или
+     косвенный ущерб, возникший в связи с использованием или
+     невозможностью использования Программы.
+
+9. ИЗМЕНЕНИЯ
+9.1. Новые версии Программы могут распространяться на условиях
+     обновлённого соглашения. К уже полученным Вами версиям
+     применяется та редакция, под которой Вы их получили.
+
+10. ПРИМЕНИМОЕ ПРАВО
+10.1. К настоящему соглашению применяется право Российской
+      Федерации (часть четвёртая ГК РФ, статьи 1235–1238).
+
+11. КОНТАКТЫ
+По всем вопросам: foxtrotsoft@mail.ru
+© Foxtrot Soft. Программа бесплатна — и останется такой.
+
+
+================================================================
+--- ENGLISH ---
+================================================================
+
+Program "Multi-Timer Panel"
+Copyright Holder: Foxtrot Soft
+Agreement version: 1.0
+
+By installing, copying or running the Program, You accept this
+Agreement. If You do not agree — uninstall the Program.
+
+1. SUBJECT
+1.1. This Agreement grants You the right to use the program
+     "Multi-Timer Panel" (the "Program") under the terms below.
+1.2. A simple (non-exclusive) license is granted. Ownership of the
+     Program remains with the Copyright Holder.
+
+2. FREE FOREVER
+2.1. The Program is free and will remain free.
+2.2. The "Support the project" button is a voluntary donation. It is
+     a token of appreciation, not a payment: a donation grants no
+     benefits, rights or obligations and is non-refundable.
+2.3. The absence of a donation does not limit any functionality of
+     the Program.
+
+3. USER RIGHTS
+You may:
+ - 3.1. Use the Program free of charge for any personal and
+        commercial purposes.
+ - 3.2. Copy and share the Program with others — provided that the
+        distribution is free of charge, the Program is passed on
+        unmodified, together with this Agreement, and with all
+        developer attributions preserved (see Section 4).
+
+4. AUTHORSHIP AND DEVELOPER ATTRIBUTION
+4.1. Removing, hiding or altering the developer attributions is
+     prohibited, including: the panel title, the "Support the
+     project" window, the email address and any other authorship
+     marks within the Program.
+4.2. Presenting the Program as Your own development or distributing
+     it on behalf of another party is prohibited.
+4.3. Attribution is required when distributing:
+     "Multi-Timer © Foxtrot Soft".
+
+5. RESTRICTIONS
+The following is prohibited:
+ - 5.1. Selling the Program as such, or including it in paid bundles
+        or packs without the written consent of the Copyright Holder.
+ - 5.2. Modifying, decompiling or disassembling the Program, or
+        distributing modified versions of it.
+ - 5.3. Using the Program in any unlawful activity.
+
+6. USER DATA
+6.1. The Program stores its settings locally on Your computer (the
+     timers_data.json file).
+6.2. The Program does not collect, transmit or sell Your data. The
+     only network action is opening the donation page upon Your
+     explicit click.
+
+7. DISCLAIMER OF WARRANTIES
+7.1. The Program is provided "as is", without any warranties, express
+     or implied. The Copyright Holder does not guarantee error-free
+     and uninterrupted operation.
+7.2. In the exclusive full-screen mode of some games, the panel may
+     not be displayed — this is a feature of Windows, not a
+     malfunction of the Program.
+
+8. LIMITATION OF LIABILITY
+8.1. The Copyright Holder shall not be liable for any direct or
+     indirect damage arising from the use or inability to use the
+     Program.
+
+9. CHANGES
+9.1. New versions of the Program may be distributed under the terms
+     of the updated Agreement. The versions You have already received
+     are governed by the edition under which You received them.
+
+10. APPLICABLE LAW
+10.1. This Agreement is governed by the law of the Russian Federation
+      (Part Four of the Civil Code of the Russian Federation,
+      Articles 1235–1238).
+
+11. CONTACT
+For all inquiries: foxtrotsoft@mail.ru
+© Foxtrot Soft. The Program is free — and will remain so.
